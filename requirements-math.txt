@@ -1,0 +1,6 @@
+# Optional: enables handwritten-math -> LaTeX recognition (Milestone 5).
+# Uncomment and `pip install -r requirements-math.txt`, then download the
+# model weights on first use (~500 MB).
+# torch>=2.2
+# transformers>=4.40
+# pillow
